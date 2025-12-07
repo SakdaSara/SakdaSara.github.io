@@ -1,0 +1,5 @@
+git init
+git add .
+git commit -m "Initial commit of my landing page"
+git remote add origin file:///D:/2025/HMN/20251207_Investment_Proposal/hmn_hub_pitchdeck_en.html>
+git push -u origin main
